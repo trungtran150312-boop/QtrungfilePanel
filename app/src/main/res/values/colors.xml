@@ -1,0 +1,11 @@
+
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="background">#0C0F1E</color>
+    <color name="neon_blue">#00E5FF</color>
+    <color name="neon_pink">#FF2D95</color>
+    <color name="panel_background">#151B35</color>
+    <color name="text_primary">#FFFFFF</color>
+    <color name="text_secondary">#AAB4D0</color>
+    <color name="button_background">#123B58</color>
+</resources>
