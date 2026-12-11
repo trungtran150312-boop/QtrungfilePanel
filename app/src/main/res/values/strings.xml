@@ -1,0 +1,11 @@
+
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">QtrungfilePanel</string>
+    <string name="login_title">NOX-CLIENT</string>
+    <string name="login_button">LOGIN</string>
+    <string name="login_hint">Enter access key</string>
+    <string name="login_error">Sai Key</string>
+    <string name="panel_title">QTRUNGFILE PANEL</string>
+    <string name="panel_status">Panel started successfully</string>
+</resources>
